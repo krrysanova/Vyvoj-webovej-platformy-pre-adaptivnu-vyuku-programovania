@@ -1,0 +1,1 @@
+# Vyvoj-webovej-platformy-pre-adaptivnu-vyuku-programovania
